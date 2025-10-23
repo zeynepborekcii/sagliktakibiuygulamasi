@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "522750192992",
+    "project_id": "myuygulama-92b1a",
+    "storage_bucket": "myuygulama-92b1a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:522750192992:android:2f2c5a99be2a25ca280205",
+        "android_client_info": {
+          "package_name": "com.example.myuygulama"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByuMGTGLkqVQJMkEqGnT6viHbO4cLTk1s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

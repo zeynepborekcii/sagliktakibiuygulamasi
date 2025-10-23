@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Healthy Life</string>
+    <string name="iliski_tipi_prompt">İlişki Seçiniz</string>
+
+    <string-array name="iliski_tipleri">
+        <item>Anne</item>
+        <item>Baba</item>
+        <item>Kardeş</item>
+        <item>Çocuk</item>
+        <item>Dede</item>
+        <item>Babaanne</item>
+        <item>Anneanne</item>
+        <item>Diğer</item>
+    </string-array>
+
+    <!-- Yeni eklenen stringler -->
+    <string name="no_appointments">Hiç randevu eklenmemiş.</string>
+    <string name="add_appointment">Randevu Ekle</string>
+
+</resources>

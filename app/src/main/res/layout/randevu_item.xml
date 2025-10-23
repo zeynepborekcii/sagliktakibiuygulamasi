@@ -1,0 +1,38 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="12dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/txtHastane"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hastane"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/txtBolum"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bölüm" />
+
+    <TextView
+        android:id="@+id/txtDoktor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Doktor" />
+
+    <TextView
+        android:id="@+id/txtTarih"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tarih" />
+
+    <TextView
+        android:id="@+id/txtNot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Not" />
+</LinearLayout>
